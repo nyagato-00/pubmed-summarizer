@@ -1,0 +1,2 @@
+# pubmed-summarizer
+PubMedの論文情報を取得して要約を作成するClaude Code用のSKillの置き場所
